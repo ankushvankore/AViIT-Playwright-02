@@ -3,7 +3,7 @@ import { scrollThePage } from "./Utilities";
 
 
 
-test("Handling Hidden control via JS", async({page})=>{
+test("Handling static webtable", async({page})=>{
     await page.goto("https://testautomationpractice.blogspot.com/?m=1");
 
     /*
