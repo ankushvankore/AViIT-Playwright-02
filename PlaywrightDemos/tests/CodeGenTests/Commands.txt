@@ -1,0 +1,11 @@
+1. npx playwright codegen
+    will open two windows and you can record a test
+    but before closing the browser copy the code generated 
+    inside playwright inspector window
+    create a new .spec.js file and paste this code
+2. npx playwright codegen -o ./tests/CodeGenTests/D02CRMLogin.spec.js
+    will automatically creates the test file in specified folder and 
+    will add the test script
+3. npx playwright codegen -o ./tests/CodeGenTests/D03MobileTest.spec.js --device "iPhone 13"
+    will automatically launch the mobile browser and will record the test
+    also automatically executes the test on specified browser
